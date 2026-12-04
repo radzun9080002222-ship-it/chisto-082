@@ -1,0 +1,26 @@
+{
+  "city": "Евпатория",
+  "cityForms": {
+    "name": "Евпатория",
+    "prepositional": "Евпатории",
+    "genitive": "Евпатории"
+  },
+  "region": "Крым",
+  "domain": "chisto-082.ru",
+  "pricingGroup": "ordinary",
+  "rates": [
+    150,
+    230,
+    370,
+    450,
+    280,
+    410,
+    500
+  ],
+  "minimumVisit": 6000,
+  "metrikaId": 114886655,
+  "webmasterVerification": "1d404a43f13bdaf9",
+  "heroPath": "images/hero-chisto-082.webp",
+  "ogPath": "images/og-chisto-082.jpg",
+  "heroLandmark": "мечеть Джума-Джами"
+}
